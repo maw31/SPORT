@@ -1,32 +1,12 @@
 #EXTM3U
-#EXTINF:-1 tvg-id="Golazo.us" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/main/logos/golazo.webp" group-title="SPORT",Golazo - SerieA
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/pluto/63a0e33a45264d000850ed7e
-#EXTINF:-1 group-title="SPORT",FIFA World Cup 2026 🇧🇷[coming]
-https://dfr80qz435crc.cloudfront.net/MNOP/Amagi/Caze/Caze_TV_BR/1080p-vtt/index.m3u8
-#EXTINF:-1 group-title="SPORT",FIFA World Cup 2026 [coming]
-https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 #EXTINF:-1 group-title="SERIE A" tvg-chno="201" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/develop/logos/skysport.webp" group-title="Sport",Sky Sport Uno
 https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SkySportUnoIT
 #EXTINF:-1 group-title="SERIE A" tvg-chno="201" tvg-logo="https://raw.githubusercontent.com/nicolofajette/Canali/refs/heads/develop/logos/skysport.webp" group-title="Sport",Sky Sport Uno
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19137/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="TENNIS" tvg-logo="https://freeshot.live/upload/source/Sky-sport-tennis.png",Sk@y Sport Tennis 
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SkySportTennisIT
-#EXTINF:-1 tvg-name="SKY F1" tvg-logo="https://freeshot.live/upload/source/sky-sport-F1-logo.png" group-title="SPORT",F1 I
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SkySportF1Italia
-#EXTINF:-1 group-title="SPORT" tvg-logo="https://freeshot.live/upload/source/Eurosport_1_logo.png",Eurosport 1
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/Euro1IT
-#EXTINF:-1 group-title="SPORT" tvg-logo=""https://freeshot.live/upload/source/Eurosport_2_logo.png",Eurosport 2
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/Euro2IT
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/SkySportCalcio-logo.png",Sky Sport Calcio
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SkySportCalcioIT
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/SkySportCalcio-logo.png",Sky Sport Calcio
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19113/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/ZonaDAZN-logo.png",Zona Dazn
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/ZonaDazn
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/daznppv.png" group-title="SERIE A",SKY DAZN 1 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=691242&extension=ts&play_token=yqQI2V00dZ
-#EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/691275.png" group-title="SERIE A",SKY SPORT ARENA UHD
-http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19128/index.m3u8
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/691275.png" group-title="SERIE A",SKY SPORT ARENA UHD
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19128/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/31/1/sky-sport-austria-logo-png_seeklogo-315325.png" group-title="SERIE A",SKY SPORT AUSTRIA CHL HD
@@ -34,25 +14,7 @@ http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2492/index.m3u8?wms
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/31/1/sky-sport-austria-logo-png_seeklogo-315325.png" group-title="SERIE A",SKY SPORT AUSTRIA CHL HD
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/2492/index.m3u8
 #EXTINF:-1 group-title="SPORT" tvg-logo="https://freeshot.live/upload/source/Sky-sport-tennis.png",Sk@y Sport Tennis I
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SkySportTennisIT
-#EXTINF:-1 tvg-name="SKY F1" tvg-logo="https://freeshot.live/upload/source/sky-sport-F1-logo.png" group-title="SPORT",F1 I
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SkySportF1Italia
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/Movistar_LaLiga-logo.png", M.LIGA CAMPEONES
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/MLIGADECAMPEONES
-#EXTINF:-1 tvg-id="ESPN2LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/ESPN2_logo.svg/960px-ESPN2_logo.svg.png" group-title="Sports",ESPN 2 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_2/ESPN_2.isml/ESPN_2.m3u8
-#EXTINF:-1 tvg-id="ESPN3LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png" group-title="Sports",ESPN 3 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-#EXTINF:-1 tvg-id="ESPN4LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png" group-title="Sports",ESPN 4 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-#EXTINF:-1 tvg-id="ESPN5LatinAmerica.us@South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN 5 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
-#EXTINF:-1 tvg-id="ESPN6LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN 6 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_6/ESPN_6.isml/ESPN_6.m3u8
-#EXTINF:-1 tvg-id="ESPN7LatinAmerica.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png" group-title="Sports",ESPN 7 Latin America (1080p)
-https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
-#EXTINF:-1 tvg-id="ESPN8TheOcho.us@ESPN8TheOchoHD" tvg-logo="https://images.fubo.tv/channel-config-ui/station-logos/on-dark/espn_8_the_ocho_bw.png" group-title="Sports",ESPN8: The Ocho (1080p)
-https://d3b6q2ou5kp8ke.cloudfront.net/ESPNTheOcho.m3u8
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:4D:02:FD&stream=1917705&extension=ts&play_token=hQQkya9ov9
 #EXTINF:-1 tvg-logo="http://turbotv.tv/logo/polsat-sport-premium-1-pl.png" group-title="UEFA",Polsat Sport Premium 1 HD PL
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/7304/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="http://turbotv.tv/logo/polsat-sport-premium-2-pl.png" group-title="UEFA",Polsat Sport Premium 2 HD PL
@@ -83,26 +45,17 @@ http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2526/index.m3u8?wms
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2527/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A" , SPORT TV 4 POR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2528/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A" , SPORT TV 5 POR
+#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A", SPORT TV 5 POR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2529/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 tvg-id="SPORTTV 1" tvg-name="SPORTTV 1" tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A UEFA",SportTV 1 FHD
-http://dns.explouddev.com:80/632270679/F823j7133R/111995
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A UEFA",SportTV 2 FHD
-http://dns.explouddev.com:80/632270679/F823j7133R/111998
-#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A UEFA",SportTV 3 HD
-http://dns.explouddev.com:80/632270679/F823j7133R/112000
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A UEFA",SportTV 4 HD
-http://dns.explouddev.com:80/632270679/F823j7133R/112002
-#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A UEFA",SportTV 5 HD
-http://dns.explouddev.com:80/632270679/F823j7133R/112004
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A" , SPORT TV 1 POR
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SPT1
-#EXTINF:-1 vg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A" , SPORT TV 2 POR
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SPT2
-#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A UEFA" group-title="SERIE A" , SPORT TV 3 POR
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SPT3
-#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A" , SPORT TV 4 POR
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/SPT4
+#EXTINF:-1 tvg-id="SPORTTV 1" tvg-name="SPORTTV 1" tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174121279237_85.png" group-title="SERIE A",SportTV 1 FHD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=107436&extension=ts&play_token=qETZHq1gVv
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506173806585584_23.png" group-title="SERIE A",SportTV 2 FHD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=107435&extension=ts&play_token=JkhLXf063o
+#EXTINF:-1 tvg-logo="https://imgur.com/QuDzhTi.png" group-title="SERIE A",SportTV 3 HD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=107434&extension=ts&play_token=XMfIspKwUx
+#EXTINF:-1 tvg-logo="https://epg.pw/media/images/channel/2022/05/06/large/20220506174832271533_58.png" group-title="SERIE A",SportTV 4 HD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=107433&extension=ts&play_token=UrecGVRN1u
+#EXTINF:-1 tvg-logo="https://imgur.com/tS7t12k.png" group-title="SERIE A",SportTV 5 HD
 #EXTINF:-1 group-title="SERIE A",Cosmote Sport 1 HD GR
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31578/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 group-title="SERIE A",Cosmote Sport 2 HD GR
@@ -152,41 +105,15 @@ http://92.247.25.42:11174/
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://www.pngfind.com/pngs/m/344-3440838_eleven-sports-logo-eleven-sports-network-logo-hd.png",Eleven Sports 1 HD PL
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2518/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://www.pngfind.com/pngs/m/344-3440838_eleven-sports-logo-eleven-sports-network-logo-hd.png",Eleven Sports 1 HD PL
-http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/4851.m3u8
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=880317&extension=ts&play_token=XoFrNxA2O3
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://www.pngfind.com/pngs/m/344-3440838_eleven-sports-logo-eleven-sports-network-logo-hd.png",Eleven Sports 2 HD PL
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2517/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://www.pngfind.com/pngs/m/344-3440838_eleven-sports-logo-eleven-sports-network-logo-hd.png",Eleven Sports 2 HD PL
-http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/4852.m3u8
-#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-extra-poland.png" group-title="Sport",Eleven Sport 3 FHD
-http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/4853.m3u8
-#EXTINF:-1 tvg-logo="https://tvprofil.com/img/kanali-logo/Eleven_Sports_4_PL_logo.png" group-title="Sport",Eleven Sport 4 FHD
-http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/4854.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football1.png" group-title="SERIE A",Match_Football_1_HD
-http://31.148.5.241:80/Match_Football_1_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football2.png" group-title="SERIE A",Match_Football_2_HD
-http://31.148.5.241:80/Match_Football_2_HD/index.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football3.png" group-title="SERIE A",Match_Football_3_HD
-http://31.148.5.241:80/Match_Football_3_HD/index.m3u8
-#EXTINF:-1 group-title="SERIE A",Cosmote Sport 1 HD GR
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31578/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="SERIE A",Cosmote Sport 2 HD GR
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31579/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="SERIE A",Cosmote Sport 3 HD GR
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/31581/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 1 DE
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19042/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 1 DE
-http://tv.cloudcdn.me:80/live.ts?channelId=125424&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 2 DE
-http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19043/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
-#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 2 DE
-http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football1.png" group-title="SERIE A",Матч! Футбол 1
-http://stream.mcquack.net/130/index.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football1.png" group-title="SERIE A", Матч! Футбол 2
-http://stream.mcquack.net/142/index.m3u8
-#EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football1.png" group-title="SERIE A", Матч! Футбол 3
-http://stream.mcquack.net/185/index.m3u8
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=880316&extension=ts&play_token=LptZdEQEoK
+#EXTINF:-1 tvg-logo="https://cdn.livesoccertv.com/images/channels/thumbnails/eleven-extra-poland.png" group-title="SERIE A",Eleven Sport 3 FHD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=880315&extension=ts&play_token=NUDM8RnBfx
+#EXTINF:-1 tvg-logo="https://tvprofil.com/img/kanali-logo/Eleven_Sports_4_PL_logo.png" group-title="SERIE A",Eleven Sport 4 FHD
+http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=880314&extension=ts&play_token=0dsSQsC52O
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football1.png" group-title="SERIE A",Match_Football_1_HD
 http://31.148.5.241:80/Match_Football_1_HD/index.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football2.png" group-title="SERIE A",Match_Football_2_HD
@@ -199,6 +126,46 @@ http://cdntv.online/low/9mlxywika2/55.m3u8
 http://cdntv.online/low/9mlxywika2/56.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football3.png" group-title="SERIE A",Match_Football_3_HD
 http://31.148.5.241:80/Match_Football_3_HD/index.m3u8
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 1 DE
+http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19042/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 1 DE
+http://tv.cloudcdn.me:80/live.ts?channelId=125424&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 2 DE
+http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19043/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
+#EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 2 DE
+http://tv.cloudcdn.me:80/live.ts?channelId=125425&uid=19260&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 1
+http://tv.cloudcdn.me:80/live.ts?channelId=125598&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 10
+http://tv.cloudcdn.me:80/live.ts?channelId=125607&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 11
+http://tv.cloudcdn.me:80/live.ts?channelId=125608&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 12
+http://tv.cloudcdn.me:80/live.ts?channelId=125609&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 13
+http://tv.cloudcdn.me:80/live.ts?channelId=125610&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 15
+http://tv.cloudcdn.me:80/live.ts?channelId=125612&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 17
+http://tv.cloudcdn.me:80/live.ts?channelId=125614&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 18
+http://tv.cloudcdn.me:80/live.ts?channelId=125615&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 2
+http://tv.cloudcdn.me:80/live.ts?channelId=125599&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 3
+http://tv.cloudcdn.me:80/live.ts?channelId=125600&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 4
+http://tv.cloudcdn.me:80/live.ts?channelId=125601&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 5
+http://tv.cloudcdn.me:80/live.ts?channelId=125602&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 6
+http://tv.cloudcdn.me:80/live.ts?channelId=125603&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 7
+http://tv.cloudcdn.me:80/live.ts?channelId=125604&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 8
+http://tv.cloudcdn.me:80/live.ts?channelId=125605&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
+#EXTINF:-1 tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-07/c033228e650924accbb0c9299a504ba8.png" group-title="SERIE A UEFA", Magenta Sport 9
+http://tv.cloudcdn.me:80/live.ts?channelId=125606&deviceSn=32DA037ED9210&deviceMac=00:1A:79:F2:0F:96
 #EXTINF:-1 group-title="SERIE A" tvg-logo="tvg-logo="https://freeshot.live/upload/source/Super-Sport-1-logo.png",SUPER SPORT TK
 https://andro.evrenesoglu101.click/checklist/androstreamlivess1.m3u8
 #EXTINF:-1 group-title="SERIE A" tvg-logo="tvg-logo="https://freeshot.live/upload/source/Super-Sport-1-logo.png",SUPER SPORT TK
@@ -223,14 +190,6 @@ http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1455.m3u8
 http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1454.m3u8
 #EXTINF:-1  group-title="Mondiale" tvg-logo="https://freeshot.live/upload/source/TSN4_Logo.png",TSN4
 http://caffe.link:25461/live/Anerroditelji/TGCZeJBZz5Bf/1453.m3u8
-#EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/DIGI_SPORT_1_logo.png" group-title="SERIE A ",Digi Sport 1 FHD
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/DIGISPORT1
-#EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/DIGI_SPORT_2_logo.png" group-title="SERIE A ",Digi Sport 2 FHD
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/DIGISPORT2
-#EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/DIGI_SPORT_3_logo.png" group-title="SERIE A ",Digi Sport 3 FHD
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/DIGISPORT3
-#EXTINF:-1 tvg-logo="https://freeshot.live/upload/source/DIGI_SPORT_4_logo.png" group-title="SERIE A ",Digi Sport 4 FHD
-https://vps-bc4b65e2.vps.ovh.net:8080/channel/freeshot/DIGISPORT4
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/22/1/digi-sport-logo-png_seeklogo-228250.png" group-title="SERIE A ",Digi Sport 1 FHD
 http://91.201.172.14:35005/
 #EXTINF:-1 tvg-logo="https://images.seeklogo.com/logo-png/22/1/digi-sport-logo-png_seeklogo-228250.png" group-title="SERIE A ",Digi Sport 2 FHD
@@ -245,9 +204,6 @@ http://79.127.207.193:80/Eurosport1HD/playlist.m3u8
 http://cdntv.online/low/9mlxywika2/1021.m3u8
 #EXTINF:-1 tvg-id="" group-title="SERIE A",Setenta Sport 2 🇷🇺
 http://cdntv.online/low/9mlxywika2/1022.m3u8
-#EXTINF:-1 tvg-id="SetantaSports1Eurasia.ie@SD" tvg-logo="https://i.imgur.com/zlJK7ca.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="SERIE A",Setanta Sports 1 Eurasia (1080p)
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-http://stream.mcquack.net/234/index.m3u8
 #EXTINF:-1 tvg-id="SetantaSports2Eurasia.ie@SD" tvg-logo="https://i.imgur.com/ouHunnK.png" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36" group-title="SERIE A",Setanta Sports 2 Eurasia (1080p)
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 http://stream.mcquack.net/235/index.m3u8
