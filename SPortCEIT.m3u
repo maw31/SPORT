@@ -19,7 +19,7 @@ http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/2492/index.m3u8?wms
 http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/2492/index.m3u8
 #EXTINF:-1 group-title="SPORT" tvg-logo="https://freeshot.live/upload/source/Sky-sport-tennis.png",Sky Sport Tennis 
 https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=2100771782
-#EXTINF:-1 group-title="SPORT" tvg-logo="https://freeshot.live/upload/source/Sky-sport-tennis.png",Sk@y Sport Tennis I
+#EXTINF:-1 group-title="SPORT" tvg-logo="https://freeshot.live/upload/source/Sky-sport-tennis.png",Sky Sport Tennis I
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:4D:02:FD&stream=1917705&extension=ts&play_token=hQQkya9ov9
 #EXTINF:-1 tvg-logo="http://turbotv.tv/logo/polsat-sport-premium-1-pl.png" group-title="UEFA",Polsat Sport Premium 1 HD PL
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/7304/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
@@ -138,6 +138,22 @@ http://cdntv.online/low/9mlxywika2/55.m3u8
 http://cdntv.online/low/9mlxywika2/56.m3u8
 #EXTINF:-1 tvg-logo="https://iptvx.one/picons/match-football3.png" group-title="SERIE A",Match_Football_3_HD
 http://31.148.5.241:80/Match_Football_3_HD/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 1 HD
+https://cdnbarinas.tvzamora.com/espn/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 2 Latin
+https://cdnbarinas.tvzamora.com/espn2/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 3 HD
+https://cdnbarinas.tvzamora.com/espn3/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 4 HD
+https://cdnbarinas.tvzamora.com/espn4/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 5
+https://cdnbarinas.tvzamora.com/espn5/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 6
+https://cdnbarinas.tvzamora.com/espn6/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN 7
+https://cdnbarinas.tvzamora.com/espn7/index.m3u8
+#EXTINF:-1group-title="UEFA" tvg-logo="https://freeshot.live/upload/source/ESPN-logo.png", ESPN Premium
+http://186.33.40.97:8789/play/22
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 1 DE
 http://u8dhz1nx.rostelekom.xyz/iptv/QEGKBQ65G85PQHFRUAYZWU55/19042/index.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTIvMjAyNCAzOjI0OjIyIFBNJmhhc2hfdmFsdWU9ZmE3SCtlZTd3d1hFbUcrc1dydWh3UT09JnZhbGlkbWludXRlcz0xODA=
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://freeshot.live/upload/source/DAZN-logo.png",DAZN 1 DE
