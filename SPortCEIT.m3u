@@ -1,12 +1,32 @@
 #EXTM3U
 #EXTINF:-1 group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio
 http://66.163.116.47:80/stream/143/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio
+http://1f93dd99.cbilant.com/iptv/FM2YENVSTBPDB8TVMWRDHWGP/19113/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio
+http://66.163.116.47/stream/35/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 251
+http://66.163.116.47/stream/35/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 252
+http://66.163.116.47/stream/95/index.m3u8 
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 253
+http://66.163.116.47/stream/98/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 254
+http://66.163.116.47/stream/131/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 257
+http://66.163.116.47/stream/47/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 258
+http://66.163.116.47/stream/17/index.m3u8
+#EXTINF:-1,group-title="SERIE A" tvg-logo="https://guidatv24.it/uploads/logos/sky-sport-calcio-1780989289309.png",Sky Sport Calcio 259
+http://66.163.116.47/stream/137/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="SERIE A",Zona DAZN (1080p)
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 #EXTINF:-1 tvg-logo="http://picons.cmshulk.com/picons/daznppv.png" group-title="SERIE A",SKY DAZN 1 UHD
 http://mag.wunderkid.live:80/play/live.php?mac=00:1A:79:D5:4F:97&stream=691242&extension=ts&play_token=yqQI2V00dZ
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WS3JZ4F.png" group-title="Sports",Sky Sport Max (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-max/index.m3u8
+#EXTINF:-1,tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Sports",Sky Sport Tennis (Italy) (1080p)
+http://66.163.116.47/stream/125/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Sky_Sport_MotoGP_-_Logo_2020.svg/960px-Sky_Sport_MotoGP_-_Logo_2020.svg.png" group-title="Sports",Sky Sport Moto GP (1080p)
 http://edge01.cdn.omxx.net/live/it/it/unit/sky-sport-moto-gp/index.m3u8
 #EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c8/Sky_Sport_Tennis.svg/960px-Sky_Sport_Tennis.svg.png" group-title="Sports",Sky Sport Tennis (Italy) (1080p)
